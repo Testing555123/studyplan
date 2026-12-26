@@ -23,7 +23,7 @@ jobs:
           --health-cmd "pg_isready -U studyplan"
           --health-interval 5s
           --health-timeout 5s
-          --health-tetries 10
+          --health-retries 10
     env:
       DATABASE_URL: postgresql://studyplan:studyplan@localhost:5432/studyplan
       BETTER_AUTH_SECRET: ci-secret
